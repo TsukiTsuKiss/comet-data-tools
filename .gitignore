@@ -1,0 +1,32 @@
+# 実データファイル
+data.txt
+cometEls.csv
+sbcomet.txt
+sbcomet.csv
+
+# 生成ファイル
+inputformat.csv
+output.csv
+*.log
+
+# Python関連
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# OS関連
+.DS_Store
+Thumbs.db
+
+# IDE関連
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 一時ファイル
+*.tmp
+*.bak
